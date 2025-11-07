@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Kasutaja\\source\\repos\\Week7Functions\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{831F60C1-87CE-45D9-B011-81CBC5975BC7}|Week7Functions\\Week7Functions.csproj|c:\\users\\kasutaja\\source\\repos\\week7functions\\week7functions\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{831F60C1-87CE-45D9-B011-81CBC5975BC7}|Week7Functions\\Week7Functions.csproj|solutionrelative:week7functions\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24E27C84-A607-4D32-B07D-B834BFB289C0}|CalculatorWithFunctions\\CalculatorWithFunctions.csproj|c:\\users\\kasutaja\\source\\repos\\week7functions\\calculatorwithfunctions\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24E27C84-A607-4D32-B07D-B834BFB289C0}|CalculatorWithFunctions\\CalculatorWithFunctions.csproj|solutionrelative:calculatorwithfunctions\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C4F0C42-8651-4E20-95FD-BE1CF6AF3313}|DisplayArrayElementsFunction\\DisplayArrayElementsFunction.csproj|c:\\users\\kasutaja\\source\\repos\\week7functions\\displayarrayelementsfunction\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C4F0C42-8651-4E20-95FD-BE1CF6AF3313}|DisplayArrayElementsFunction\\DisplayArrayElementsFunction.csproj|solutionrelative:displayarrayelementsfunction\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Kasutaja\\source\\repos\\Week7Functions\\DisplayArrayElementsFunction\\Program.cs",
+              "RelativeDocumentMoniker": "DisplayArrayElementsFunction\\Program.cs",
+              "ToolTip": "C:\\Users\\Kasutaja\\source\\repos\\Week7Functions\\DisplayArrayElementsFunction\\Program.cs",
+              "RelativeToolTip": "DisplayArrayElementsFunction\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T12:06:09.535Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Kasutaja\\source\\repos\\Week7Functions\\CalculatorWithFunctions\\Program.cs",
+              "RelativeDocumentMoniker": "CalculatorWithFunctions\\Program.cs",
+              "ToolTip": "C:\\Users\\Kasutaja\\source\\repos\\Week7Functions\\CalculatorWithFunctions\\Program.cs",
+              "RelativeToolTip": "CalculatorWithFunctions\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T11:36:25.676Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Kasutaja\\source\\repos\\Week7Functions\\Week7Functions\\Program.cs",
+              "RelativeDocumentMoniker": "Week7Functions\\Program.cs",
+              "ToolTip": "C:\\Users\\Kasutaja\\source\\repos\\Week7Functions\\Week7Functions\\Program.cs",
+              "RelativeToolTip": "Week7Functions\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T10:11:41.318Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
